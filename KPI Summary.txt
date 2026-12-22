@@ -1,0 +1,27 @@
+BANKING TRANSACTION INTELLIGENCE
+KPI SUMMARY – DAY 02 HACKATHON
+
+Transaction Overview
+- Total Transactions: 1,984
+- Total Debit Amount: ₹1,08,50,028
+- Total Credit Amount: ₹97,88,382
+
+Transaction Risk Analysis
+- Failed Transactions: 191
+- Suspicious Transactions: 409
+- Normal Transactions: 1,575
+- High Risk Transactions: 401
+- Medium Risk Transactions: 7
+- Low Risk Transactions: 1
+
+Account and Branch Overview
+- Unique Accounts: 119
+- Total Branches: 10
+- Transaction Modes: 5
+
+Dashboard Description
+The Power BI dashboard provides an overview of banking transactions, including transaction volumes, debit and credit amounts, daily and monthly trends, transaction modes, risk categories, active accounts, and branch-wise activity.
+
+The dashboard also includes interactive filters for transaction date, branch, transaction mode, and risk category.
+
+**Note:** Suspicious transactions are flagged for investigation and do not necessarily confirm fraudulent activity.
